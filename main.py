@@ -17,7 +17,7 @@ else:
 def tick_button():
     to_learn.remove(current_card)
     data = pd.DataFrame(to_learn)
-    data.to_csv(f"./data/{language_title[0]} words_to_learn.csv", index = False)
+    data.to_csv("./data/words_to_learn.csv", index = False)
 
     next_card()
 
